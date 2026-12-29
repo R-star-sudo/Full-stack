@@ -4,9 +4,9 @@ const quantity = "3";
 const discount = 10;
 const gst = 18;
 let subtotal=price*quantity;
-let discountPrice=subtotal/discount;
+let discountPrice=(subtotal*discount)/100;
 let discountAmount=subtotal-discountPrice;
-let gstPrice=(discountAmount*18)/100;
+let gstPrice=(discountAmount*gst)/100;
 let final=discountAmount+gstPrice;
 console.log(`Product: ${product}`);
 console.log(`Quantity: ${quantity}`);
@@ -20,3 +20,6 @@ if(final>1000){
 }else{
   console.log("delivery not free");
 }
+// const delivery=final>=100 ? "Free" :"Paid";
+// console.log(`Delivery: ${delivery}`);
+// java script me int nhi number hote hai
